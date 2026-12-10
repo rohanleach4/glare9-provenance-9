@@ -1,5 +1,7 @@
 # Provenance•9 MySQL Connector
 
+> Local demo startup: see [server-startup.md](../../../server-startup.md) for the canonical server commands, URLs, ports and health checks.
+
 This workspace is a separately runnable transactional-outbox connector. It has no access to customer business tables and never writes `.g9p` files directly.
 
 ## Development database

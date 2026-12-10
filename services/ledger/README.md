@@ -1,5 +1,7 @@
 # Provenance•9 Ledger Service
 
+> Local demo startup: see [server-startup.md](../../../server-startup.md) for the canonical server commands, URLs, ports and health checks.
+
 This workspace exposes the authenticated ingestion boundary for database connectors. It durably retains versioned events before routing and manages bounded active blocks and segments. Contract version 1 seals synchronously; stable contract version 2 accepts first, allows segments to span requests and supports authenticated receipt polling.
 
 ## Configure

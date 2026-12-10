@@ -1,5 +1,7 @@
 # G9P conformance vectors
 
+> Local demo startup: see [server-startup.md](../../server-startup.md) for the canonical server commands, URLs, ports and health checks.
+
 `g9p-v1-v2-vectors.json` is a language-neutral JSON manifest containing base64-encoded sealed objects, exact expected commitments and declarative invalid mutations. It contains public keys and signatures but no private key material.
 
 Consumers must:

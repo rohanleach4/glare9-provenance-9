@@ -1,5 +1,7 @@
 # Provenance•9
 
+> Local demo startup: see [server-startup.md](../server-startup.md) for the canonical server commands, URLs, ports and health checks.
+
 Provenance•9 is a Foundation-stage, independently verifiable governance evidence ledger. It preserves append-only event history in compressed, signed `.g9p` segments without requiring an application to replace its operational database.
 
 Provenance•9 is an open-source project stewarded by Glare•9. The established technical identifiers—including `glare9-provenance`, `@glare9/provenance`, `.g9p`, and the `g9p` CLI—remain unchanged for compatibility.

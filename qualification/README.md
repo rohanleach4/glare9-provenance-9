@@ -1,5 +1,7 @@
 # Technical qualification evidence
 
+> Local demo startup: see [server-startup.md](../../server-startup.md) for the canonical server commands, URLs, ports and health checks.
+
 This directory contains public schemas and non-secret project findings only. Never store database URLs, credentials, certificates, private keys, customer identifiers or generated deployment reports in the repository.
 
 `security-findings.json` is the versioned project register. An empty list means no currently recorded finding; it is not independent-review approval. Add every discovered issue with severity and lifecycle status, and retain resolved entries.
